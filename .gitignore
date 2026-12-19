@@ -35,3 +35,13 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Datos privados y salidas locales
+.env
+.env.*
+*.log
+*.mv.db
+*.trace.db
+.DS_Store
+/imagenes/
+application-local.properties

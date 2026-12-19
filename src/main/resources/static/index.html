@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="Sala 7, un cineclub de ficción. Descubre seis películas, conoce al reparto y escribe tu crítica.">
+  <title>Sala 7 · Cineclub</title>
+  <link rel="icon" href="arte/sala.svg">
+  <link rel="stylesheet" href="sala.css">
+  <script defer src="gestion.js"></script>
+  <script defer src="sala.js"></script>
+</head>
+<body>
+  <a class="salto" href="#cartelera">Saltar a la cartelera</a>
+  <header>
+    <a class="marca" href="./index.html" aria-label="Sala 7, inicio"><img src="arte/sala.svg" width="38" height="38" alt="">Sala 7</a>
+    <nav aria-label="Cineclub">
+      <button id="inicio" aria-pressed="true">Cartelera</button>
+      <button id="guardadas" aria-pressed="false">Mi lista <span id="cuenta"></span></button>
+      <button id="reparto">Reparto</button>
+    </nav>
+    <div class="acceso">
+      <button id="administrar" hidden>Administrar</button>
+      <button id="perfil" hidden></button>
+      <a id="volver" hidden href="../../proyectos.html">← Portfolio</a>
+    </div>
+  </header>
+  <main>
+    <section class="escenario" aria-label="Películas destacadas" aria-roledescription="carrusel" hidden>
+      <div id="fondo"></div>
+      <div id="portada" aria-live="polite"></div>
+      <div class="mandos">
+        <span id="paso"></span>
+        <button id="atras" aria-label="Película anterior">←</button>
+        <button id="adelante" aria-label="Película siguiente">→</button>
+      </div>
+    </section>
+    <section id="cartelera" aria-labelledby="titulo">
+      <div class="barra">
+        <h2 id="titulo">En cartelera</h2>
+        <div class="filtros">
+          <label class="buscador">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="buscar" type="search" aria-label="Buscar película, dirección o reparto" placeholder="Buscar…" maxlength="100">
+          </label>
+          <select id="genero" aria-label="Género"><option value="">Todos los géneros</option></select>
+        </div>
+      </div>
+      <p class="sutil" id="estado" role="status">Cargando la cartelera…</p>
+      <div id="peliculas"></div>
+      <nav id="paginas" aria-label="Páginas de películas"></nav>
+    </section>
+    <noscript>Activa JavaScript para explorar el catálogo y escribir críticas.</noscript>
+  </main>
+  <footer id="sala"><p>Sala 7 · Jorge Pallol Trigueros</p><p id="aviso"></p></footer>
+  <dialog id="dialogo" aria-labelledby="nombre-modal">
+    <div class="cabecera"><h2 id="nombre-modal"></h2><button class="cerrar" aria-label="Cerrar">×</button></div>
+    <div id="contenido"></div>
+  </dialog>
+  <div id="mensaje" role="status"></div>
+</body>
+</html>
