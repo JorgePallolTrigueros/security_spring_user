@@ -1,0 +1,233 @@
+{
+  "peliculas": [
+    {
+      "id": 1,
+      "titulo": "Salitre",
+      "genero": "Drama",
+      "anio": 2026,
+      "duracion": 108,
+      "direccion": "Alma Rivas",
+      "sinopsis": "Al volver a la isla donde creció, Vera descubre que el faro lleva años encendiéndose a la misma hora en que desapareció su padre.",
+      "imagen": "/arte/salitre.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 1,
+          "nombre": "Maia Vilar",
+          "personaje": "Vera"
+        },
+        {
+          "id": 6,
+          "nombre": "Simón Sanz",
+          "personaje": "Tomás"
+        },
+        {
+          "id": 2,
+          "nombre": "Darío Orma",
+          "personaje": "Elías"
+        }
+      ],
+      "galeria": [
+        {
+          "id": 1,
+          "url": "/arte/marea.jpg"
+        }
+      ],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 5,
+          "texto": "El sonido del mar cuenta la mitad de la historia. Me quedaría a ver otra vez ese amanecer."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "La señal",
+      "genero": "Ciencia ficción",
+      "anio": 2025,
+      "duracion": 116,
+      "direccion": "Leo Serra",
+      "sinopsis": "Un técnico de radio recibe la misma llamada desde dos planetas distintos. Tiene hasta el fin del eclipse para responder.",
+      "imagen": "/arte/senal.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 2,
+          "nombre": "Darío Orma",
+          "personaje": "Bruno"
+        },
+        {
+          "id": 5,
+          "nombre": "Sara Néboa",
+          "personaje": "Alba"
+        }
+      ],
+      "galeria": [],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 4,
+          "texto": "Una cuenta atrás que se disfruta incluso en los silencios."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Días de azul",
+      "genero": "Comedia",
+      "anio": 2026,
+      "duracion": 94,
+      "direccion": "Inés Albor",
+      "sinopsis": "Dos hermanas heredan un coche sin marcha atrás y una lista de pueblos que su abuela nunca llegó a visitar.",
+      "imagen": "/arte/azul.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 3,
+          "nombre": "Inés Albor",
+          "personaje": "Rita"
+        },
+        {
+          "id": 1,
+          "nombre": "Maia Vilar",
+          "personaje": "Emma"
+        }
+      ],
+      "galeria": [],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 5,
+          "texto": "Quiero hacer ese viaje con mi hermana."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Pulso",
+      "genero": "Drama",
+      "anio": 2024,
+      "duracion": 102,
+      "direccion": "Gael Marín",
+      "sinopsis": "Cuando el último club de jazz del barrio anuncia su cierre, un pianista sin repertorio recibe una petición imposible.",
+      "imagen": "/arte/pulso.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 2,
+          "nombre": "Darío Orma",
+          "personaje": "Nico"
+        },
+        {
+          "id": 4,
+          "nombre": "Álex Montiel",
+          "personaje": "Iván"
+        }
+      ],
+      "galeria": [],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 4,
+          "texto": "El solo de piano final merece una sala en silencio."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "El valle",
+      "genero": "Misterio",
+      "anio": 2025,
+      "duracion": 99,
+      "direccion": "Nora Díaz",
+      "sinopsis": "Una guarda forestal encuentra en la nieve las marcas de un camino que solo existe en el cuaderno de su madre.",
+      "imagen": "/arte/valle.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 5,
+          "nombre": "Sara Néboa",
+          "personaje": "Lara"
+        },
+        {
+          "id": 4,
+          "nombre": "Álex Montiel",
+          "personaje": "Joel"
+        }
+      ],
+      "galeria": [],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 4,
+          "texto": "La niebla es un personaje más."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Marea viva",
+      "genero": "Documental",
+      "anio": 2024,
+      "duracion": 83,
+      "direccion": "Mara Lago",
+      "sinopsis": "Durante un invierno entero, Simón sale a faenar al amanecer. En tierra, su nieta graba los sonidos de un oficio que cambia.",
+      "imagen": "/arte/marea.jpg",
+      "activa": true,
+      "reparto": [
+        {
+          "id": 6,
+          "nombre": "Simón Sanz",
+          "personaje": "Él mismo"
+        }
+      ],
+      "galeria": [],
+      "criticas": [
+        {
+          "usuario": "proyeccion",
+          "nota": 5,
+          "texto": "Un retrato precioso del trabajo de madrugada."
+        }
+      ]
+    }
+  ],
+  "actores": [
+    {
+      "id": 1,
+      "nombre": "Maia Vilar",
+      "biografia": "Actriz de teatro y cine nacida en Vigo. En Salitre interpreta a una ingeniera que vuelve a la isla de su infancia.",
+      "imagen": "/arte/salitre.jpg"
+    },
+    {
+      "id": 2,
+      "nombre": "Darío Orma",
+      "biografia": "De los escenarios de Madrid a la ciencia ficción. También compone música para cine.",
+      "imagen": "/arte/pulso.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Inés Albor",
+      "biografia": "Intérprete y guionista. Su primera comedia, Días de azul, recorre las carreteras del sur.",
+      "imagen": "/arte/azul.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Álex Montiel",
+      "biografia": "Actor de reparto especializado en personajes que guardan un secreto.",
+      "imagen": ""
+    },
+    {
+      "id": 5,
+      "nombre": "Sara Néboa",
+      "biografia": "Intérprete de origen gallego. Con El valle firma su primer papel protagonista.",
+      "imagen": ""
+    },
+    {
+      "id": 6,
+      "nombre": "Simón Sanz",
+      "biografia": "Marinero y narrador de historias de la costa cantábrica.",
+      "imagen": ""
+    }
+  ]
+}
